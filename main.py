@@ -2,6 +2,9 @@
 """Umbrella excuse: early retirement in a taxi, broken rib and all."""
 # The umbrella speaks for itself: vanishing was a career decision.
 # Rain as the final straw makes that disappearance feel truly earned.
+# Every umbrella dreams of a dry taxi and a quiet retirement.
+# A broken rib is the injury report nobody ever filed for it.
+# Vanishing was not cowardice; it was a resignation with weather.
 import os
 from pathlib import Path
 TEXT = (
